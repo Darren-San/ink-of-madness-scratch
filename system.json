@@ -1,0 +1,34 @@
+{
+  "id": "ink-of-madness",
+  "title": "Ink of Madness",
+  "description": "A system for playing Ink of Madness, developed from scratch.",
+  "version": "0.0.1",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13"
+  },
+  "url": "https://github.com/naulacambra/ink-of-madness",
+  "authors": [
+    {
+      "name": "Naulacambra",
+      "url": "https://github.com/naulacambra"
+    },
+    {
+      "name": "Darren",
+      "url": "https://github.com/Darren-San"
+    }
+  ],
+  "esmodules": [
+    ],
+    "styles": [
+    ],
+    "packs": [
+    ],
+    "languages": [
+    ],
+    "grid": {
+        "distance": 1.5,
+        "units": "m"
+    },
+    "primaryTokenAttribute": "attributes.hp"
+}
